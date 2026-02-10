@@ -1,0 +1,32 @@
+[
+  {
+    "company": "华东智能制造集团",
+    "industry": "制造业",
+    "use_case_fit": 24,
+    "budget_level": "high",
+    "decision_access": 18,
+    "urgency": "high",
+    "engagement_signal": 9,
+    "pain_point": "生产排程与质检效率低"
+  },
+  {
+    "company": "新零售连锁品牌A",
+    "industry": "零售",
+    "use_case_fit": 19,
+    "budget_level": "medium",
+    "decision_access": 12,
+    "urgency": "medium",
+    "engagement_signal": 7,
+    "pain_point": "门店运营数据分散，决策滞后"
+  },
+  {
+    "company": "区域物流服务商B",
+    "industry": "物流",
+    "use_case_fit": 14,
+    "budget_level": "low",
+    "decision_access": 8,
+    "urgency": "low",
+    "engagement_signal": 4,
+    "pain_point": "客服工单处理成本高"
+  }
+]
